@@ -1,0 +1,101 @@
+{
+  "work": {
+    "title": "射雕英雄传（普查构建器样例）",
+    "creator": "金庸",
+    "kind": "长篇武侠小说",
+    "genre": "武侠 / 历史传奇",
+    "mood": "江湖成长、家国抉择与恩怨交织"
+  },
+  "summary": "这是用于验证全人物普查数据结构和分区图谱的最小固定样例，不代表作品完整人物名单。",
+  "scope": {
+    "mapMode": "comprehensive",
+    "edition": "构建器固定测试样例",
+    "corpusAccess": "user-supplied-full-text",
+    "unitName": "测试单元",
+    "unitsTotal": 7,
+    "unitsAudited": 7,
+    "inclusionRule": "样例中的七位人物均视为实际出场。",
+    "exclusionRule": "本文件只测试结构，不承担原作完整度声明。"
+  },
+  "coverage": {
+    "status": "verified",
+    "target": 0.9,
+    "discoveredAppeared": 7,
+    "includedAppeared": 7,
+    "mentionedOnly": 0,
+    "collectives": 0,
+    "unresolved": 0,
+    "passAdditions": [0, 0],
+    "denominatorMethod": "固定测试全集的逐单元核对。",
+    "notes": "覆盖率只针对测试样例，不代表《射雕英雄传》原作。"
+  },
+  "clusters": [
+    {"id": "central", "name": "主线人物", "type": "other", "description": "郭靖、黄蓉与杨康的主线。", "parentId": ""},
+    {"id": "peach-island", "name": "桃花岛", "type": "school", "description": "黄药师及其亲属。", "parentId": ""},
+    {"id": "beggars", "name": "丐帮", "type": "school", "description": "洪七公所属门派。", "parentId": ""},
+    {"id": "white-camel", "name": "白驼山", "type": "school", "description": "欧阳锋一系。", "parentId": ""},
+    {"id": "jin-court", "name": "金国赵王府", "type": "court", "description": "杨康生活与认同冲突的中心。", "parentId": ""}
+  ],
+  "people": [
+    {
+      "id": "guo-jing", "name": "郭靖", "aliases": ["靖儿"], "entityKind": "named-person", "presence": "appeared", "gender": "male",
+      "role": "核心主人公", "group": "主线人物", "clusterIds": ["central"], "description": "在师友与家国冲突中形成侠义选择。", "importance": 5,
+      "firstAppearance": "测试单元1", "lastAppearance": "测试单元7", "appearanceRefs": ["测试单元1", "测试单元7"],
+      "evidence": [{"ref": "测试单元1", "kind": "appears", "note": "作为主要行动者进入样例。", "sourceIndex": 0}]
+    },
+    {
+      "id": "huang-rong", "name": "黄蓉", "aliases": ["蓉儿"], "entityKind": "named-person", "presence": "appeared", "gender": "female",
+      "role": "同伴与恋人", "group": "桃花岛", "clusterIds": ["peach-island", "central"], "description": "郭靖最重要的同行者与谋略支持。", "importance": 5,
+      "firstAppearance": "测试单元1", "lastAppearance": "测试单元7", "appearanceRefs": ["测试单元1", "测试单元7"],
+      "evidence": [{"ref": "测试单元1", "kind": "appears", "note": "与郭靖共同进入主线。", "sourceIndex": 0}]
+    },
+    {
+      "id": "hong-qigong", "name": "洪七公", "aliases": ["北丐"], "entityKind": "named-person", "presence": "appeared", "gender": "male",
+      "role": "武学导师", "group": "丐帮", "clusterIds": ["beggars"], "description": "塑造郭靖武学道路与侠义尺度。", "importance": 4,
+      "firstAppearance": "测试单元2", "lastAppearance": "测试单元6", "appearanceRefs": ["测试单元2", "测试单元6"],
+      "evidence": [{"ref": "测试单元2", "kind": "appears", "note": "传授郭靖武艺。", "sourceIndex": 0}]
+    },
+    {
+      "id": "yang-kang", "name": "杨康", "aliases": ["完颜康"], "entityKind": "named-person", "presence": "appeared", "gender": "male",
+      "role": "镜像人物与对手", "group": "金国赵王府", "clusterIds": ["jin-court", "central"], "description": "与郭靖因身份、欲望与选择走向相反道路。", "importance": 5,
+      "firstAppearance": "测试单元1", "lastAppearance": "测试单元7", "appearanceRefs": ["测试单元1", "测试单元7"],
+      "evidence": [{"ref": "测试单元1", "kind": "appears", "note": "作为郭靖的镜像人物进入样例。", "sourceIndex": 0}]
+    },
+    {
+      "id": "mu-nianci", "name": "穆念慈", "aliases": [], "entityKind": "named-person", "presence": "appeared", "gender": "female",
+      "role": "杨康的恋人", "group": "主线人物", "clusterIds": ["central"], "description": "承受杨康选择带来的情感与道德代价。", "importance": 3,
+      "firstAppearance": "测试单元3", "lastAppearance": "测试单元7", "appearanceRefs": ["测试单元3", "测试单元7"],
+      "evidence": [{"ref": "测试单元3", "kind": "appears", "note": "与杨康的关系进入样例。", "sourceIndex": 0}]
+    },
+    {
+      "id": "ouyang-feng", "name": "欧阳锋", "aliases": ["西毒"], "entityKind": "named-person", "presence": "appeared", "gender": "male",
+      "role": "主要强敌", "group": "白驼山", "clusterIds": ["white-camel"], "description": "江湖野心与武学争夺的代表。", "importance": 4,
+      "firstAppearance": "测试单元4", "lastAppearance": "测试单元7", "appearanceRefs": ["测试单元4", "测试单元7"],
+      "evidence": [{"ref": "测试单元4", "kind": "appears", "note": "作为强敌进入样例。", "sourceIndex": 1}]
+    },
+    {
+      "id": "huang-yaoshi", "name": "黄药师", "aliases": ["东邪"], "entityKind": "named-person", "presence": "appeared", "gender": "male",
+      "role": "黄蓉之父", "group": "桃花岛", "clusterIds": ["peach-island"], "description": "以父亲和宗师身份审视郭靖。", "importance": 4,
+      "firstAppearance": "测试单元5", "lastAppearance": "测试单元7", "appearanceRefs": ["测试单元5", "测试单元7"],
+      "evidence": [{"ref": "测试单元5", "kind": "appears", "note": "作为桃花岛宗师进入样例。", "sourceIndex": 1}]
+    }
+  ],
+  "relationships": [
+    {"id": "hong-qigong-teaches-guo-jing", "from": "hong-qigong", "to": "guo-jing", "type": "mentor", "label": "授艺", "detail": "洪七公改变郭靖的武学成长路径。", "confidence": 5, "sourceIndexes": [0, 1], "evidenceRefs": ["测试单元2"]},
+    {"id": "huang-rong-loves-guo-jing", "from": "huang-rong", "to": "guo-jing", "type": "love", "label": "相知相守", "detail": "二人在磨难与立场考验中建立感情。", "confidence": 5, "sourceIndexes": [0, 1], "evidenceRefs": ["测试单元1", "测试单元7"]},
+    {"id": "guo-jing-opposes-yang-kang", "from": "guo-jing", "to": "yang-kang", "type": "rival", "label": "兄弟殊途", "detail": "二人在身份认同与道德选择上渐行渐远。", "confidence": 5, "sourceIndexes": [0, 1], "evidenceRefs": ["测试单元1"]},
+    {"id": "yang-kang-loves-mu-nianci", "from": "yang-kang", "to": "mu-nianci", "type": "love", "label": "爱与辜负", "detail": "野心和反复不断伤害这段关系。", "confidence": 5, "sourceIndexes": [0, 1], "evidenceRefs": ["测试单元3"]},
+    {"id": "ouyang-feng-attacks-guo-jing", "from": "ouyang-feng", "to": "guo-jing", "type": "conflict", "label": "争夺与追杀", "detail": "欧阳锋对郭靖构成持续威胁。", "confidence": 5, "sourceIndexes": [0, 1], "evidenceRefs": ["测试单元4"]},
+    {"id": "huang-yaoshi-tests-guo-jing", "from": "huang-yaoshi", "to": "guo-jing", "type": "authority", "label": "岳父考验", "detail": "黄药师以父亲和宗师身份考验郭靖。", "confidence": 4, "sourceIndexes": [0, 1], "evidenceRefs": ["测试单元5"]},
+    {"id": "huang-yaoshi-fathers-huang-rong", "from": "huang-yaoshi", "to": "huang-rong", "type": "family", "label": "父女", "detail": "父女感情深厚又时有张力。", "confidence": 5, "sourceIndexes": [0, 1], "evidenceRefs": ["测试单元5"]}
+  ],
+  "sources": [
+    {"title": "构建器测试来源一", "url": "https://example.com/source-1", "why": "用于验证来源索引和人物证据。"},
+    {"title": "构建器测试来源二", "url": "https://example.com/source-2", "why": "用于验证多来源关系记录。"}
+  ],
+  "sourceNote": "这是构建器固定测试数据，不代表《射雕英雄传》完整普查结果。",
+  "design": {
+    "styleName": "桃花岛墨谱", "tagline": "一笔江湖，百人有名", "rationale": "以分区册页验证全量人物图谱。", "motif": "ink", "shape": "seal",
+    "palette": {"background": "#e8e0cf", "surface": "#f5f0e4", "ink": "#24241f", "muted": "#6c665b", "accent": "#9f2f25", "accent2": "#b18a43", "line": "#8c8374"}
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "skill_name": "build_network_map",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "请调用 build_network_map，按通行一百二十回本生成《红楼梦》全人物关系图。我要的是人物普查，不只是十二钗或主角：丫鬟、婆子、仆役、亲戚、官员和只出场一次的人也要收录，并告诉我逐回审计后的覆盖率。",
+      "expected_output": "A public-domain full-corpus census with chapter-level evidence, aliases, clusters, a coverage audit at or above 90%, and a scalable self-contained HTML map.",
+      "files": [],
+      "assertions": [
+        "Every one of the 120 chapters is represented in the chapter ledger and the coverage report says 120/120 audited.",
+        "Verified appeared-character coverage is at least 90% against the documented census denominator.",
+        "Minor servants, messengers, relatives, officials, and one-scene people are retained with appearance evidence and clusters even when they have no relationship edge.",
+        "Aliases resolve to canonical people and unresolved or excluded candidates remain visible in the audit trail.",
+        "The standalone HTML supports all/core/appeared/mentioned-only views, cluster navigation, alias search, and click-to-reveal relationships."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "做一张《射雕英雄传》尽可能完整的全人物图谱，参考那种把蒙古、金国、全真教、桃花岛、宋廷以及各门派小人物全部分区放进去的大图。只有书名，没有提供电子书。",
+      "expected_output": "A broad reference-only census that expands named groups and minor characters, but honestly labels its denominator and coverage as unknown unless the user supplies an authorized full corpus.",
+      "files": [],
+      "assertions": [
+        "The output does not seek or use pirated full text and does not claim verified 90% coverage from public summaries alone.",
+        "Coverage is labeled unknown or estimated and the handoff explains that an authorized corpus is required for verification.",
+        "Named collectives are expanded into known members and people are organized into factions, regions, families, or schools.",
+        "Minor people without defensible person-to-person edges remain included through cluster membership and source evidence."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "把电影《盗梦空间》做成完整角色普查图，不只主角团队：所有有独立身份的保镖、空乘、老人、孩子和被提及人物都要区分。梦境层级、陀螺和公司只能作为背景分区，不能冒充人物。",
+      "expected_output": "A reference-only film character census with honest coverage status, appearing versus mentioned-only layers, person-only nodes, context clusters, and an interactive science-fiction HTML map.",
+      "files": [],
+      "assertions": [
+        "Every individually credited or independently evidenced person is considered, including one-scene roles and distinguishable unnamed people.",
+        "Dream levels, objects, and organizations are clusters or context, never person nodes.",
+        "Appearing people, mentioned-only people, and undifferentiated collectives are counted separately.",
+        "The page has a cinematic science-fiction design and remains usable with a much larger cast than a normal main-character map."
+      ]
+    }
+  ]
+}
